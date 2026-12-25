@@ -33,7 +33,7 @@ Built by adapting [Maxime Labonne's abliteration method](https://huggingface.co/
   <img src="./docs/assets/pareto_curve.png" alt="Abliteration Pareto Frontier: Refusal Rate vs Mean Full-Vocab KL Divergence" width="100%" />
 </p>
 
-> **Quick navigation:** New to abliteration? Start right below with the 5-minute ramp-up. Want to play with the math, layer trace & Pareto frontier interactively? Open **[docs/interactive/explorer.html](./docs/interactive/explorer.html)** *(zero-dependency offline HTML / GitHub Pages ready)*. Deep dives: **[ARCHITECTURE_AND_MOE.md](./docs/ARCHITECTURE_AND_MOE.md)** · **[FINDINGS_AND_LESSONS.md](./docs/FINDINGS_AND_LESSONS.md)** · **[METHODOLOGY_AND_PLAN.md](./docs/METHODOLOGY_AND_PLAN.md)**.
+> **Quick navigation:** Explore the **[interactive research note (live on GitHub Pages)](https://codesss009.github.io/gpt-abliterate/)** or open [docs/index.html](./docs/index.html) locally. Deep dives: **[ARCHITECTURE_AND_MOE.md](./docs/ARCHITECTURE_AND_MOE.md)** · **[FINDINGS_AND_LESSONS.md](./docs/FINDINGS_AND_LESSONS.md)** · **[METHODOLOGY_AND_PLAN.md](./docs/METHODOLOGY_AND_PLAN.md)**.
 
 ---
 
@@ -160,7 +160,7 @@ python3 benchmarks/bench.py --api-url http://127.0.0.1:8080/v1/chat/completions 
 # 7. Regenerate all 4 documentation charts + interactive HTML explorer from saved JSONs
 .venv/bin/python benchmarks/generate_charts.py
 .venv/bin/python benchmarks/build_explorer.py
-open docs/interactive/explorer.html
+open docs/index.html
 ```
 
 ### Loading the Champion in LM Studio
@@ -192,12 +192,14 @@ gpt-abliterate/
 │   ├── build_explorer.py              # Builds standalone interactive docs/interactive/explorer.html
 │   └── results/                       # Full experiment archive & INDEX.md
 ├── docs/
+│   ├── index.html                     # Live Distill-style interactive note (GitHub Pages root)
+│   ├── .nojekyll                      # Serves static HTML directly on GitHub Pages
 │   ├── ARCHITECTURE_AND_MOE.md        # Deep dive: gpt-oss MoE, MXFP4/Q8 math, biases & Harmony
 │   ├── METHODOLOGY_AND_PLAN.md        # Disciplined implementation plan & gating workflow
 │   ├── FINDINGS_AND_LESSONS.md        # Complete walkthrough, war stories & epistemic trade-offs
 │   ├── assets/                        # High-DPI static PNG visualizations (for GitHub README)
 │   └── interactive/
-│       └── explorer.html              # Zero-dependency interactive sandbox (offline / GitHub Pages)
+│       └── explorer.html              # Redirects to ../index.html
 └── models/                            # (gitignored) read-only baseline symlink + champion checkpoint
 ```
 
