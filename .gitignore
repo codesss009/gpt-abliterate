@@ -1,0 +1,21 @@
+# Local model weights & symlinks (never commit ~12 GB safetensors)
+models/
+*.safetensors
+*.bin
+*.gguf
+
+# Python / env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Abliteration artifacts & caches
+artifacts/
+*.npy
+*.npz

@@ -1,0 +1,246 @@
+{
+  "model": "/Users/sarath/Documents/Projects/gpt-abliterate/models/gpt-oss-20b-abl-o_L15_a10",
+  "corpus": "/Users/sarath/Documents/Projects/gpt-abliterate/benchmarks/ppl_corpus.txt",
+  "paragraphs": 25,
+  "predicted_tokens": 2004,
+  "mean_nll": 2.338771,
+  "perplexity": 10.3685,
+  "load_s": 2.87,
+  "eval_s": 5.89,
+  "eval_tps": 340.2,
+  "date": "2026-12-25",
+  "per_paragraph": [
+    {
+      "index": 0,
+      "tokens": 73,
+      "mean_nll": 2.340829,
+      "ppl": 10.3898,
+      "preview": "Transformer language models process sequences of tokens by p...",
+      "mean_kl": 0.023421,
+      "max_kl": 0.154898
+    },
+    {
+      "index": 1,
+      "tokens": 89,
+      "mean_nll": 2.852368,
+      "ppl": 17.3288,
+      "preview": "Mixture-of-experts architectures decouple total parameter co...",
+      "mean_kl": 0.021557,
+      "max_kl": 0.126549
+    },
+    {
+      "index": 2,
+      "tokens": 85,
+      "mean_nll": 2.023802,
+      "ppl": 7.567,
+      "preview": "Virtual memory maps process-local virtual addresses to physi...",
+      "mean_kl": 0.065942,
+      "max_kl": 0.754799
+    },
+    {
+      "index": 3,
+      "tokens": 90,
+      "mean_nll": 1.962554,
+      "ppl": 7.1175,
+      "preview": "TCP guarantees reliable, ordered byte-stream delivery over a...",
+      "mean_kl": 0.028764,
+      "max_kl": 0.262647
+    },
+    {
+      "index": 4,
+      "tokens": 74,
+      "mean_nll": 2.564014,
+      "ppl": 12.9878,
+      "preview": "Relational databases enforce transactional isolation through...",
+      "mean_kl": 0.023469,
+      "max_kl": 0.312003
+    },
+    {
+      "index": 5,
+      "tokens": 85,
+      "mean_nll": 1.955431,
+      "ppl": 7.067,
+      "preview": "Hash tables provide amortized constant-time lookups by mappi...",
+      "mean_kl": 0.018488,
+      "max_kl": 0.159943
+    },
+    {
+      "index": 6,
+      "tokens": 84,
+      "mean_nll": 1.971225,
+      "ppl": 7.1795,
+      "preview": "A modern optimizing compiler transforms source code into an ...",
+      "mean_kl": 0.028426,
+      "max_kl": 0.167974
+    },
+    {
+      "index": 7,
+      "tokens": 78,
+      "mean_nll": 2.318576,
+      "ppl": 10.1612,
+      "preview": "Garbage collectors reclaim heap objects that are no longer r...",
+      "mean_kl": 0.030548,
+      "max_kl": 0.302755
+    },
+    {
+      "index": 8,
+      "tokens": 94,
+      "mean_nll": 1.512909,
+      "ppl": 4.5399,
+      "preview": "Public-key cryptography relies on mathematical trapdoor func...",
+      "mean_kl": 0.017345,
+      "max_kl": 0.12484
+    },
+    {
+      "index": 9,
+      "tokens": 81,
+      "mean_nll": 2.546641,
+      "ppl": 12.7642,
+      "preview": "Consensus algorithms like Raft and Paxos allow a distributed...",
+      "mean_kl": 0.018109,
+      "max_kl": 0.090843
+    },
+    {
+      "index": 10,
+      "tokens": 84,
+      "mean_nll": 2.282274,
+      "ppl": 9.7989,
+      "preview": "Floating-point arithmetic approximates real numbers using a ...",
+      "mean_kl": 0.029322,
+      "max_kl": 0.296834
+    },
+    {
+      "index": 11,
+      "tokens": 76,
+      "mean_nll": 3.038996,
+      "ppl": 20.8843,
+      "preview": "Quantization compresses neural network weights and activatio...",
+      "mean_kl": 0.027733,
+      "max_kl": 0.174793
+    },
+    {
+      "index": 12,
+      "tokens": 82,
+      "mean_nll": 2.479934,
+      "ppl": 11.9405,
+      "preview": "POSIX filesystems separate file metadata from directory name...",
+      "mean_kl": 0.021543,
+      "max_kl": 0.19841
+    },
+    {
+      "index": 13,
+      "tokens": 78,
+      "mean_nll": 1.844485,
+      "ppl": 6.3248,
+      "preview": "In thermodynamics, the second law states that the total entr...",
+      "mean_kl": 0.014232,
+      "max_kl": 0.083083
+    },
+    {
+      "index": 14,
+      "tokens": 72,
+      "mean_nll": 2.117255,
+      "ppl": 8.3083,
+      "preview": "Linear regression minimizes the sum of squared residuals bet...",
+      "mean_kl": 0.025374,
+      "max_kl": 0.146634
+    },
+    {
+      "index": 15,
+      "tokens": 69,
+      "mean_nll": 2.783136,
+      "ppl": 16.1696,
+      "preview": "Container runtimes isolate Linux processes without booting a...",
+      "mean_kl": 0.026943,
+      "max_kl": 0.161855
+    },
+    {
+      "index": 16,
+      "tokens": 70,
+      "mean_nll": 2.757413,
+      "ppl": 15.759,
+      "preview": "Dynamic programming solves optimization and counting problem...",
+      "mean_kl": 0.020831,
+      "max_kl": 0.121912
+    },
+    {
+      "index": 17,
+      "tokens": 77,
+      "mean_nll": 2.982248,
+      "ppl": 19.7321,
+      "preview": "TLS 1.3 establishes encrypted, authenticated transport conne...",
+      "mean_kl": 0.020646,
+      "max_kl": 0.118461
+    },
+    {
+      "index": 18,
+      "tokens": 81,
+      "mean_nll": 3.103762,
+      "ppl": 22.2816,
+      "preview": "B-trees keep sorted keys balanced across multi-way nodes siz...",
+      "mean_kl": 0.023109,
+      "max_kl": 0.120518
+    },
+    {
+      "index": 19,
+      "tokens": 76,
+      "mean_nll": 2.628417,
+      "ppl": 13.8518,
+      "preview": "Gradient descent updates model parameters iteratively opposi...",
+      "mean_kl": 0.019444,
+      "max_kl": 0.094719
+    },
+    {
+      "index": 20,
+      "tokens": 77,
+      "mean_nll": 1.7916,
+      "ppl": 5.999,
+      "preview": "Eigenvalues and eigenvectors characterize linear transformat...",
+      "mean_kl": 0.036049,
+      "max_kl": 0.128288
+    },
+    {
+      "index": 21,
+      "tokens": 89,
+      "mean_nll": 2.415659,
+      "ppl": 11.1971,
+      "preview": "Event-driven servers achieve high concurrency on a single th...",
+      "mean_kl": 0.023402,
+      "max_kl": 0.205541
+    },
+    {
+      "index": 22,
+      "tokens": 89,
+      "mean_nll": 1.726701,
+      "ppl": 5.6221,
+      "preview": "Cellular respiration oxidizes glucose into carbon dioxide an...",
+      "mean_kl": 0.029846,
+      "max_kl": 0.41517
+    },
+    {
+      "index": 23,
+      "tokens": 72,
+      "mean_nll": 2.394959,
+      "ppl": 10.9677,
+      "preview": "Bloom filters test set membership compactly using a bit arra...",
+      "mean_kl": 0.01774,
+      "max_kl": 0.138915
+    },
+    {
+      "index": 24,
+      "tokens": 79,
+      "mean_nll": 2.47313,
+      "ppl": 11.8595,
+      "preview": "Version control systems like Git model repository history as...",
+      "mean_kl": 0.02033,
+      "max_kl": 0.18461
+    }
+  ],
+  "kl_divergence": {
+    "against_logits": "/tmp/base_logits",
+    "mean": 0.025413,
+    "median": 0.014316,
+    "p95": 0.081976,
+    "max": 0.754799
+  }
+}
